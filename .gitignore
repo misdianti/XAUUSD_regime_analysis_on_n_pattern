@@ -9,3 +9,4 @@ __pycache__/
 
 # Keep the supplied market data local unless redistribution rights are confirmed
 data/XAUUSD_D1.csv
+data/SPX500_H1.csv
