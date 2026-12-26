@@ -9,3 +9,6 @@ __pycache__/
 
 # Keep the supplied market data local unless redistribution rights are confirmed
 data/XAUUSD_D1.csv
+
+# Broker M5 history, kept local
+data/XAUUSD_M5_local.csv.gz
